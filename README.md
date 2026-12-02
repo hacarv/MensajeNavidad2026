@@ -1,4 +1,4 @@
-# El Niño de Belén — v0.1.6
+# El Niño de Belén — v0.1.7
 Sitio estático en español. Abrir index.html para revisar localmente. Para probar compartir, usar HTTPS o localhost.
 
 ## Publicación
@@ -29,3 +29,6 @@ Nota personal de cierre y enlace directo de contacto por WhatsApp. El número de
 
 ## Cambios v0.1.6
 Redacción definitiva de la nota personal de cierre. Se conserva íntegramente el resto del contenido, el diseño y las funcionalidades.
+
+## Cambios v0.1.7
+Se invierte el orden de las dos últimas secciones: «De corazón, para ti» precede a «El regalo de la Navidad». Sin otros cambios.
